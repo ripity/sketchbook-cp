@@ -1,5 +1,8 @@
-// SPDX-FileCopyrightText: 2026 ripity
-// SPDX-License-Identifier: MIT
+/*! 
+ * Copyright (c) 2026 ripity
+ * Released under the MIT Licence
+ * https://github.com/ripity/sketchbook-cp
+ */
 
 void setup() {
   size(1280, 720);
