@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 Your Name
+// SPDX-License-Identifier: MIT
+
 void setup() {
   size(1280, 720);
   background(#FFFF00);
@@ -10,7 +13,7 @@ void draw() {
   int step = 5;
   for(int x = 0; x <= width; x += step) {
     for(int y = 0; y <= height; y += step) {
-      float nf = noise(x * 0.03, y * 0.03, frameCount * 0.01);
+      float nf = noise(x * 0.005, y * 0.005, frameCount * 0.01);
       float sz = nf * step * 2;
       float rad = nf * PI * 2;
       if(sz > step * 0.5) {
@@ -25,5 +28,5 @@ void draw() {
 }
 
 void keyPressed() {
-  saveFrame("../media/noise-wonder-####.jpg");
+  saveFrame("../../media/images/noise_wonder_####.jpg");
 }
