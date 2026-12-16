@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2026 Your Name
+// SPDX-FileCopyrightText: 2026 ripity
 // SPDX-License-Identifier: MIT
 
 void setup() {
